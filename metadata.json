@@ -1,0 +1,5 @@
+{
+  "name": "PhotoAtlas",
+  "description": "A modern photo management app that visualizes your memories on an interactive world map using GPS EXIF data.",
+  "requestFramePermissions": []
+}
